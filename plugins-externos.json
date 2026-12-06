@@ -1,0 +1,191 @@
+[
+  {
+    "name": "superpowers",
+    "role": "Método de desenvolvimento, depuração e verificação.",
+    "source": "https://github.com/obra/superpowers",
+    "group": "Base do Core",
+    "referenceVersion": "7.0.2"
+  },
+  {
+    "name": "ecc",
+    "role": "Padrões de engenharia e componentes adequados à stack.",
+    "source": "https://github.com/affaan-m/ECC",
+    "group": "Base do Core",
+    "referenceVersion": "2.2.3"
+  },
+  {
+    "name": "claude-code-setup",
+    "role": "Diagnóstico inicial do projeto em leitura e recomendações.",
+    "source": "https://github.com/anthropics/claude-plugins-official",
+    "group": "Base do Core",
+    "referenceVersion": "1.0.0"
+  },
+  {
+    "name": "context7",
+    "role": "Documentação atual de APIs; é também uma integração MCP.",
+    "source": "https://github.com/upstash/context7",
+    "group": "Base do Core",
+    "referenceVersion": "1.0.4"
+  },
+  {
+    "name": "ponytail",
+    "role": "Implementação com reaproveitamento e menos código novo.",
+    "source": "https://github.com/DietrichGebert/ponytail",
+    "group": "Base do Core",
+    "referenceVersion": "5.3.3"
+  },
+  {
+    "name": "caveman",
+    "role": "Respostas curtas; opt-out manual.",
+    "source": "https://github.com/akramsystems/caveman",
+    "group": "Base do Core",
+    "referenceVersion": "1.1.2"
+  },
+  {
+    "name": "animation-studio",
+    "role": "Vídeo desenhado por código; distinto da animação 3D no Blender.",
+    "source": "https://github.com/i-afaqrashid/claude-animation-studio",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.1.0"
+  },
+  {
+    "name": "anti-ai-writing",
+    "role": "Revisar o estilo de textos.",
+    "source": "https://github.com/avectats7/anti-ai-writing",
+    "group": "Especialidade opcional",
+    "referenceVersion": "2.1.0"
+  },
+  {
+    "name": "claude-md-management",
+    "role": "Manutenção de instruções quando solicitada.",
+    "source": "https://github.com/anthropics/claude-plugins-official",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.0.0"
+  },
+  {
+    "name": "claude-security",
+    "role": "Revisão de segurança quando necessária.",
+    "source": "https://github.com/anthropics/claude-plugins-official",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.13.1"
+  },
+  {
+    "name": "cowork-plugin-management",
+    "role": "Criar e adaptar plugins quando solicitado.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.2.2"
+  },
+  {
+    "name": "design",
+    "role": "Fluxos de design, UX e acessibilidade.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.2.0"
+  },
+  {
+    "name": "design-skills",
+    "role": "Pesquisa, crítica e trabalho de UX.",
+    "source": "https://github.com/cuellarfr/design-skills",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.0.0"
+  },
+  {
+    "name": "desktop-commander",
+    "role": "Ferramentas de terminal e arquivos via MCP.",
+    "source": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.2.0"
+  },
+  {
+    "name": "engineering",
+    "role": "Arquitetura, revisão e documentação técnica.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.2.0"
+  },
+  {
+    "name": "frontend-design",
+    "role": "Criação de interfaces web.",
+    "source": "https://github.com/anthropics/claude-plugins-official",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.1.1"
+  },
+  {
+    "name": "mattpocock-skills",
+    "role": "Práticas de engenharia e investigação de requisitos.",
+    "source": "https://github.com/mattpocock/skills",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.2.3"
+  },
+  {
+    "name": "product-management",
+    "role": "Especificações e planejamento de produto.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.2.0"
+  },
+  {
+    "name": "reverse-engineering",
+    "role": "Analisar e decompilar arquivos conforme o formato.",
+    "source": "https://github.com/EncidXVII/claude-reverse-engineering-skill",
+    "group": "Especialidade opcional",
+    "referenceVersion": "2.2.3"
+  },
+  {
+    "name": "roblox-dev",
+    "role": "Desenvolvimento Roblox/Luau.",
+    "source": "https://github.com/ivar-anon/roblox-dev",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.1.0"
+  },
+  {
+    "name": "skill-creator",
+    "role": "Criar e revisar skills quando solicitado.",
+    "source": "https://github.com/anthropics/claude-plugins-official",
+    "group": "Especialidade opcional",
+    "referenceVersion": "unknown"
+  },
+  {
+    "name": "superdesign",
+    "role": "Design e implementação de interfaces.",
+    "source": "https://github.com/superdesigndev/superdesign-skill",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.6.0"
+  },
+  {
+    "name": "ui-consistency",
+    "role": "Manter a interface coerente com o projeto.",
+    "source": "https://github.com/kamenkurtev/ui-consistency",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.4.0"
+  },
+  {
+    "name": "unity",
+    "role": "Orientações da plataforma Unity; não substitui a conexão MCP do projeto.",
+    "source": "https://github.com/Unity-Technologies/unity-agent-plugin",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.1.10-beta"
+  },
+  {
+    "name": "unslop",
+    "role": "Refinar a aparência de interfaces em dev-web.",
+    "source": "https://github.com/heydamir/unslop",
+    "group": "Especialidade opcional",
+    "referenceVersion": "unknown"
+  },
+  {
+    "name": "watch-video",
+    "role": "Analisar referências em vídeo; dependências conforme o autor.",
+    "source": "https://github.com/MarcinSufa/claude-watch-video",
+    "group": "Especialidade opcional",
+    "referenceVersion": "1.0.0"
+  },
+  {
+    "name": "zizi-skills",
+    "role": "Planejamento, revisão e continuidade do trabalho.",
+    "source": "https://github.com/ziazon/zizi-skills",
+    "group": "Especialidade opcional",
+    "referenceVersion": "0.5.0"
+  }
+]

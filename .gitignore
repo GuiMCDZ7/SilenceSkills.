@@ -1,0 +1,15 @@
+work/
+outputs/
+.claude/
+.claude.json
+.env
+.env.*
+.credentials.json
+settings.json
+installed_plugins.json
+known_marketplaces.json
+*.zip
+*.log
+*.tmp
+__pycache__/
+.DS_Store

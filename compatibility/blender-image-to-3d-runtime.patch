@@ -1,0 +1,19 @@
+--- blender-image-to-3d/SKILL.md
++++ blender-image-to-3d/SKILL.md
+@@ -22,8 +22,14 @@
+ - Blender 4.2 or newer (used through 5.2), run headless: `blender --background --python <script> -- <args>`.
+   Blender 5.x changed several APIs these builds touch; `references/blender-5-notes.md` lists them
+   with runtime, baking and review lessons.
+-  Resolve the binary once: `$BLENDER_BIN`, then `blender` on PATH, then
+-  `/Applications/Blender.app/Contents/MacOS/Blender`. Workbench renders need no GPU on macOS or
++  Resolve the binary once: `$BLENDER_BIN`, then `$BLENDER_PATH`, then `blender` on PATH.
++  On Windows, if those are absent, read `env.BLENDER_PATH` from the existing Blender MCP
++  entry in the active client configuration, or query `bpy.app.binary_path` from the intended
++  connected Blender instance. Validate that the executable exists and run `--version`.
++  Set `BLENDER_BIN` only for the current process/children or pass the quoted executable
++  explicitly (PowerShell: `& $env:BLENDER_BIN ...`); do not change global PATH or reinstall.
++  Only on macOS, try `/Applications/Blender.app/Contents/MacOS/Blender` as a fallback.
++  Workbench renders need no GPU on macOS or
+   Windows; on a headless Linux box without a GPU, pass `--engine cycles` to review_render.py.
+ - A live Blender session through an MCP server (execute-Python tool) is optional and useful for
+   inspection. Even then, build through the numbered scripts and save the same master file, so the

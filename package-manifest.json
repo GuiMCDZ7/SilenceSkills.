@@ -1,0 +1,692 @@
+{
+  "package": "claude-code-desktop-skills",
+  "version": 3,
+  "profileCount": 27,
+  "legacyRuleSha256": "cb89b1d825f5aa1d3f12e87f4fd5a4cb01412e138df45706f051f9933e013b56",
+  "profiles": [
+    {
+      "name": "dev-animation",
+      "treeHash": "90e14202b2dd38e6b12dd6db9206a91b5735d09d191a08204ffca6863e38b501",
+      "previousTreeHashes": [
+        "2ec4a2a999023fda7a344fab0822e090c410fa7d535d6973d873d429d56c57d7",
+        "be766fc2a7848f874c74d4dee406462b2f35b4dc179943ebce42b5ce92036ec7",
+        "b45604de2fe4a3a04df3be88ceeda5990861bd010dff49fdfbccb1ea87cf32ad",
+        "ef6b1d73452bf190920763bc1b1611717a488cb3aa68a9c342f5f6412c2daa58",
+        "76844d97dd29252d29e780178939e010a21cf934aabee42e79a1a14baec81c0a",
+        "90e14202b2dd38e6b12dd6db9206a91b5735d09d191a08204ffca6863e38b501"
+      ]
+    },
+    {
+      "name": "dev-assets",
+      "treeHash": "ac2ecda6024ec55b9746e0ddd81344fb6c0d2010caf4ea1e1b419cafe7447637",
+      "previousTreeHashes": [
+        "63af49e201b8287d19fe00040be58d7849a1541b5fdffaa7c3cc3cd5ccb7e317",
+        "fb32d4d6588e79a1cc427b7cda6d17751df0a68229d0ef11a36477a46ffc3e8f",
+        "8a1ca1b35d1857b8c16f3e7fd74f5c6e89dc7f0e9754c7cdeb58e0af1ec5f554",
+        "77ad0e14f3136efe17e1be7c7afb6c8c52456fb3cc81d84d01946b0ef3c2719b",
+        "3fdfa16e205195e1ef4ea58fdcfde44f9a56626bd54a290d253cb76503d89b2f",
+        "9a970bae52a69f8f1053fd8bdf6fe9cc3d9871256f60db10bd80057082104507",
+        "ac2ecda6024ec55b9746e0ddd81344fb6c0d2010caf4ea1e1b419cafe7447637"
+      ]
+    },
+    {
+      "name": "dev-audit",
+      "treeHash": "f2f11603822be890fe40dbec79c25352f62036d489dd49dcecd0fd25f1de3914",
+      "previousTreeHashes": [
+        "b13e168679b82e25f48d7ea42b90d2338089bbe13c6142f65413e32938065f01",
+        "e1fe6ab9ceba553628a7b98adc61d0309eae38bea10e51c83093bf1b9a05fb15",
+        "32d0cd2117bb73ff81b3b4e5e8b77d41ec1f7e33ebe8622576664c6dc9b9f5ac",
+        "23b73fb5eb935690914f5e0bc32ae128b1e84d13816c81edf6d1bcca20654f09",
+        "f2f11603822be890fe40dbec79c25352f62036d489dd49dcecd0fd25f1de3914"
+      ]
+    },
+    {
+      "name": "dev-backend",
+      "treeHash": "87ed042bfb43cb697d8a7e3e3c40867233911a8e37938e04f3ac8401bf7cb994",
+      "previousTreeHashes": [
+        "ad5c96d4e494cf1c6205d33be89de7f6b867b994e37422d564dd2b255d2f7356",
+        "7210e77d981668c9b4806d8bb31e8aca8ba71fa105f63d070b353cf31011729e",
+        "5d07c93a39c64497307f46bee3c06561145ae4379c8d7bcaa3244bc194b9abf7",
+        "79a275c1864ec5d0dae23bc6c5676dbf77b21dd463daa50c248cb354133d29ca",
+        "7cd3263826424074169a939adc470e7d616850e387b99153996ca387ed04a10f",
+        "7db34c5496f572debbfc760aee68da05545233bad84f3a16d8ff7044c0ad0ce6",
+        "b340a45ea6199e4d29ab1f8e4ba9066cbf67c1c0098f99fcb55ff9c8c3f20fc8"
+      ]
+    },
+    {
+      "name": "dev-blender",
+      "treeHash": "d70828e99e34a30343bc3a1a34623ba130ca1cd9a91e38804077406b8c100d56",
+      "previousTreeHashes": [
+        "b03383f6e1d8af2c6e5a9d0c729a6cad95db919f1dc7946899ca629fe6e26ec6",
+        "0580b1df3feb0adec6f6745cbcbf258ee1deba19794f4a2919256ffe754f14af",
+        "ab4f4a00eafcf425c7637a222cb525f2dda20e1429639d63e42c7dbdf4b37269",
+        "9075edbb35c358e9e6f3292f391b86b1d241afccd13219b5a6639898e5f5e92d",
+        "e806fce914f9c45b7bb04add0bb9768fea22182abcff6a1fdf4338925b2af406",
+        "fbc8729b644bee519da76f8991919ce163c1ce260aede66a03e510aa02a58c26",
+        "8ae489e71b7317a0a1431d7232b3a6102bc53a4af2a05c2fddba9baa6c94b3c6",
+        "2c8bf7ba6692d08c4508e8811c475ab56a002bd4820d8efc6163f5f000698184",
+        "7f3f06173c2a66c5facc9601cc05006bfc2f56925e4be760b18e053f176711bb"
+      ]
+    },
+    {
+      "name": "dev-core",
+      "treeHash": "9d9109334e0a1f8625c795a5e0c77be39ac23cd845aa95f317b90f883241a57c",
+      "previousTreeHashes": [
+        "b1440dc14c96026a058663072e8a7d6bcb71b2a7b97751d0bd7e92abbabd0f36",
+        "eaad3e8e7dc697cfabf8907b379b85f1edb03acab2664a2439b8892cf1d948f2",
+        "224bdfc84aaf3079726bc1d72f35969089447441c4515ae7b7eadf3323750b59",
+        "402d292201f6d989fb4446b4901c8d01fe1291b521048ddc51d9cbaf10185706",
+        "0cca29e01d4235530947e8ce5434a8e111544b69fcabd7a5d87ed907a9e566df",
+        "004e8ad35a687bf59f3d3d2414dd80937ce2c8874ea75c5d39be5f6411df57da",
+        "179ce6f22c5142cbe3567e4335479d264c3b17671e22aaecc0ba1e1435192f0f",
+        "4af319ccc4339168bc5053d3c6059ef2f42d785d9670a486f6aa75b08e6705fc"
+      ]
+    },
+    {
+      "name": "dev-debug",
+      "treeHash": "54a224fc3b74643a825ff1cb9a96dbcfc9099de1915ed4768263f019fb68e98a",
+      "previousTreeHashes": [
+        "a0aea6897399a409b62491cad441d33c023dcb3616fa702e7171e8dc69918641",
+        "0776183836177af2902797ebc3533bdf20987510b0b7fa263ce77c019b42c7a0",
+        "33416ee2bd39fee73ab686b15917f9748ccce3494fd366e8e4fe3d4ecc6fc856",
+        "2403c421667626e5305e9a060149ef4d3310412f4a32763b7f4417fcd3b02aed",
+        "96987da195b35e6ae7a0121ada48e3e155a657334129588fdc860a920625df32",
+        "8b09f0d203bff1c4601a4a094a0b2a0b43b8442cb7aac6294fe93c0c02f3694e",
+        "54a224fc3b74643a825ff1cb9a96dbcfc9099de1915ed4768263f019fb68e98a"
+      ]
+    },
+    {
+      "name": "dev-desktop",
+      "treeHash": "a62c38a7c2c8d45a4cdc7861ec2f2a67d5ef81637c2464cb086dff022fbbf0bc",
+      "previousTreeHashes": [
+        "175c14a5b1275fd6c06dd5b56528efb31c3052bf012955268a2bce83604d20b9",
+        "2a1aa60cb2212d3f4975d0e812f4cc2a4ed12afeac50e9397320075c72a1b4c1",
+        "d8b1e3f65551b42380949a0819ecc49c36b6576bb0ba0c217aea3d70d8e25b6c",
+        "e8f3eeec1bd6ebd19e4e01bb8506ee646988348e0404cd3dea64692b4bd9a3bb",
+        "3884dfbe12d22da625bbe9cabfaa097af5013a09ccbf2e5a71094b6dcee0dc0b",
+        "ab58c5a7acc8180803d712c17196bd9f2cd9470810203e6f938619b6368881c6",
+        "a62c38a7c2c8d45a4cdc7861ec2f2a67d5ef81637c2464cb086dff022fbbf0bc"
+      ]
+    },
+    {
+      "name": "dev-docs",
+      "treeHash": "d1f841c1e95a4b92a3601849adb055a682d0f4d38fd5cc6d87956d5d4a870a0b",
+      "previousTreeHashes": [
+        "c40f4d1c729f6327320105e017e3f813912ea5500f023f22ae3798cef6983fd6",
+        "0967edd316a397a1d3f52a6c80b13fad8c9ee5d3e264cdd2155e1674136044f3",
+        "a9082f8449da240aa495455331aebff534c8d7f69a49e5865c4baff2b7498f02",
+        "01109fa7d81358f277d7b6efa6190257b7a5ddce1c5ddf5e7f3bd2ec0c20fc8f",
+        "d1f841c1e95a4b92a3601849adb055a682d0f4d38fd5cc6d87956d5d4a870a0b"
+      ]
+    },
+    {
+      "name": "dev-extract",
+      "treeHash": "05efb077af21625fd90e62c3c99ac7bfe9567c22a21a8ff1b371083fa5341793",
+      "previousTreeHashes": [
+        "f7e46ad7fe191e1420b5982f37fade39f19be468e18d005d42d8aa3a8292908f",
+        "ca1754f64154a4991cc7317b058b6cae114e3d2931478aec39ff45fc1906d93d",
+        "72070a971c23ce57ca1f308285fb53f8d921bb7bb6a91a022575bcbd20e386a4",
+        "05efb077af21625fd90e62c3c99ac7bfe9567c22a21a8ff1b371083fa5341793"
+      ]
+    },
+    {
+      "name": "dev-mcp",
+      "treeHash": "397a1ffde58763de343f505c30efbe6b80b111d950ba2eda985947e0a45e6aa1",
+      "previousTreeHashes": [
+        "bd74efab5215dc2a383ba232853863c5160403630640a3b5d775037747ef0c65",
+        "3007f883e53abbc63ad6737cf36276620e226b9ad9d6dc86c02452dbe1452a81",
+        "0dc707f03b32648b69145ac7399ec45f9f04c506ad7324800182b003c1066d22",
+        "d8268c24c2a7001b56fbc3c2719b0f264c886c478c35d995f1f61230efecd00e",
+        "397a1ffde58763de343f505c30efbe6b80b111d950ba2eda985947e0a45e6aa1"
+      ]
+    },
+    {
+      "name": "dev-modeling",
+      "treeHash": "eefbe9ab0016aadcd26bc66ac5c9f6f5d4f2433307aec2a7c47308b1209d8d61",
+      "previousTreeHashes": [
+        "e20fd5f19ac43806392d74c1754568ede169e09a597b9ac1375b3cac10092742",
+        "c31ab48f4245b72fa4f963dca1787b7da7b469b7056656c91791a1b54ed3d51e",
+        "d0ef1474d1fb6038228270961bda2703704a7e3db80e9787da9084ac0bf71d69",
+        "c385e3b80d876b84618968184d1e3b61a5eabce385a5dfc028069fcee4eb0bdf",
+        "78d183d2303b53257e64daf2241ce29f411ea14b6bd2fefcba482d9901db1303",
+        "bc388ae006b90d5281a1b895255d95ac529be97ef9163474174d928b5927ae10",
+        "faeaf52029a21c6f1090ed279ab2aedcdcdbafd5117a82510c3d9920dfadec99"
+      ]
+    },
+    {
+      "name": "dev-performance",
+      "treeHash": "f1e7c560f4f2e004899891ed4cf4ea89b13bb66b1be787f4e1ee22ffd4d67dbd",
+      "previousTreeHashes": [
+        "6fc80be1c501a90c4233c87b356e92eebc3a223987f340427a428be535892f73",
+        "e827ce46a2967bc9d741c176a684aecdbc82127a37460eb016f91ec67e9f0c11",
+        "caa089a4134c46ae8c14c52f6074fd6582df6190593bc6f0a8c489190877ef51",
+        "c3f74f06bde1884dc2efc7ce483224d40e008be1f6aa7868655901b24a1cb7cb",
+        "5be74b0c5cbd2dc0112d9d12454ab4883dfe2bef18ced9ecb4e8bf9b59903a30",
+        "e0d53a6d30e00fe3b74971a06c4da38cb365fbeeef6e0819f161e737c5eee4c2",
+        "f1e7c560f4f2e004899891ed4cf4ea89b13bb66b1be787f4e1ee22ffd4d67dbd"
+      ]
+    },
+    {
+      "name": "dev-procedural",
+      "treeHash": "ac0ce7b7c1a48d5061407be2b84462d40d953395637ca47d3e724706bed01c2e",
+      "previousTreeHashes": [
+        "356a842e76655a383f86fe810a0c43440b21fb97525ffd63b628116c6d37eb99",
+        "df249936eb0987c699d64b2581628c0ff05ee102ede137c15c7eaf02d341f702",
+        "7240bac61c17afefaa2caab8b4d9f11f2800cdaf4549d7a0083099119d8efab5",
+        "5f3c351592ceab20d0e26ca974e2020ed134b42a565d5dddd7a49ea2c4281bcb",
+        "ac0ce7b7c1a48d5061407be2b84462d40d953395637ca47d3e724706bed01c2e"
+      ]
+    },
+    {
+      "name": "dev-python",
+      "treeHash": "83d4d27e7202811635f5cc0eee14bfb3c103a52a8ec704a7cc48fbb0bee1a7bd",
+      "previousTreeHashes": [
+        "8986e3185fa18de250fbcb27442c5859adc480e19810a21d3f1c39e16479e8e4",
+        "45680df80748a077749a595cabd0c008c6a275c703128405be4223edd9a5e5d9",
+        "0fe1d5728e405d332cc8edc096bea18d5990638185a3026ce8a15e3fe941a0ad",
+        "444758531bc6ae155fbfe2549b9a9790b2ecdd79a7ef1e14da0fa10339493332",
+        "9cf523c9c068227c4feea0d6f5a21c6671b15df8956b4c7041c277c1d3c99015",
+        "7eb6693e81d5e8d37697f8c42ade991dd6e2a1ca3e38f6963d386fe9fb4fe59b",
+        "83d4d27e7202811635f5cc0eee14bfb3c103a52a8ec704a7cc48fbb0bee1a7bd"
+      ]
+    },
+    {
+      "name": "dev-research",
+      "treeHash": "2eec02b0b186eb43db99b307e0b2d45256960259aadeedf6ef3fe94f5451e795",
+      "previousTreeHashes": [
+        "8c827e78bf33c0709e364651e063793bd9df9674eec8c3fdd594eb9d0c7dd0f7",
+        "3d22639729c0be14f8acb0cb1fa99c1df1657b8554c1d14e9678100ea1fa81d3",
+        "7b899463f77d39dab669a180d56a5789497b7e623e3420e7f4b96521924e1749",
+        "e914e28161ded483368c209560a2636d666e6a69d14f55dcb5f8cfc47966167b",
+        "2eec02b0b186eb43db99b307e0b2d45256960259aadeedf6ef3fe94f5451e795"
+      ]
+    },
+    {
+      "name": "dev-rigging",
+      "treeHash": "09c10a46926537ecc8b625cbd4a36f290be0ead2660287957b695ea6c5fcc5ac",
+      "previousTreeHashes": [
+        "4d27ffd70a5f901feb1073cc6a44a6d5876a530f4e94eda9df9658b7d87bc0d2",
+        "ba95e4ff53f47ee46a81477969dc03d6f2d747bfd5eaad3d0e832cb06f7b28bd",
+        "d45ac52962c0258f255e7ecb23db49736455ac28df5ce9067926420f0fdb22ee",
+        "8fbef8c2e9e9c78f4fb491715e9d18e0bc57e88b52b62e48d24f2d94ebcff0b2",
+        "38c3d2fafad55a29f69d2f801a0d8406cd77cf2206c1487369a6477cef689507",
+        "1071d76be3d27f788c62ad5a9e95f8d551b5c611ff3adec934b00519f17741d5"
+      ]
+    },
+    {
+      "name": "dev-roblox",
+      "treeHash": "e09c1be2e5bddb4480e775e725d8839b9afebbb3899d5c138f83404ac578ff2e",
+      "previousTreeHashes": [
+        "b8aa44389ffd88702472158fe5424b734c229e99cc9459831461a943916f0731",
+        "4ad3c95e83e63f151ce524e8280502b942a5da25b18a2d06bd80629d389edc64",
+        "d63244ae3d8944ee57e2291885570bc1ca912fc2e54b65d75e6bcf453bf12258",
+        "56b93a4be05eba0d1259fec0a9879f59dadd0b3d762548eea59abf45b9632b56",
+        "656cd2c5c88c092c83356c91304e9539b23b175bdea4eddee7381a8c9887e4d1",
+        "66854f2ecd6ca53707b8926a8217e5ba9e62b073001b133e33e9855ac4d89913",
+        "76bae3a93e601b733ea86052f45c1917163491fa1ee294f769cd2da229e3cefe",
+        "78453072805cef54f7603992c844142d9f4c4f3cb7ad2ae176807d1d9dd22ba2"
+      ]
+    },
+    {
+      "name": "dev-security",
+      "treeHash": "388bbe06a7c35be728a66f2af54607ab31f0c755a988a10bb4f2a41cc2ab399b",
+      "previousTreeHashes": [
+        "eee83ecff982cf31cb8d8b6a3b3301f0a3eb05d0df067c554549a47f689a9733",
+        "0cd5bd7118e9edf9b8db55dd85b654f98947eb01cc4dcb225e4206ec00847184",
+        "ee3b50a5a934d4c0854758d5e1adc564ce0fa2b58eda24294a8e4a90f931b871",
+        "43aa91776d38ad70212c74a781328d806dbed8fbe3ec05c3bafcd606a7899c90",
+        "f0050ad4d5e26a746743d8878e1eebfddbddd4f8b2112bfa163819cda975af5a",
+        "4b6decec7b0ac3375bc11d306cf47058491a5c02b1fba97e8fae111798a81f40",
+        "388bbe06a7c35be728a66f2af54607ab31f0c755a988a10bb4f2a41cc2ab399b"
+      ]
+    },
+    {
+      "name": "dev-setup",
+      "treeHash": "717d6aacd6b791cfece3358c238262513ecf074b738636759ac9af17ac01ec5c",
+      "previousTreeHashes": [
+        "9d97f65d271cb7b8ecf334cfdac47a5835e848a7c7bc8705e8b30dc8ea7125bf",
+        "5cf6c639989ae0cc68686c415b22743fc9bbbf51a06f1dd41ef3fa790b9003d3",
+        "5a28993c1346d778363e9d9849f88bbc0bb4f7f7bfdaf3a9c6b2c497bf646fe1",
+        "020c7997d04f05c604feb5d9922d553716d17574bedaf889f6064d803335cd31",
+        "717d6aacd6b791cfece3358c238262513ecf074b738636759ac9af17ac01ec5c"
+      ]
+    },
+    {
+      "name": "dev-shaders",
+      "treeHash": "a44912afc3a92385c19d2178dc1a8268ef3e221a4c7e96839d3757147cc81435",
+      "previousTreeHashes": [
+        "3ce5ca608ee47aad9ec35b74f692314b09234630f9f98691c903343eb56c7e95",
+        "a74d8ab9fac609e545aab1d11e81aaf869ba0a712b3045a8915d6e575108218f",
+        "c6047c56fa65df67431d2893e3e75a3ecf7781e106acec13f04bfe3ed58d8bec",
+        "8b1f82d2b056606e90bcf451510031e3edfb1560dc343072e0f534bdeea5ac2a",
+        "17107c3f1a329b122211684ad4bdee5602ef6729cdc460784823351eb05c89de",
+        "48bcb3dd337f2e9109cffa3c4e1cd70d8d11210d2047f61a6ff7530088c5a8d1",
+        "a44912afc3a92385c19d2178dc1a8268ef3e221a4c7e96839d3757147cc81435"
+      ]
+    },
+    {
+      "name": "dev-texturing",
+      "treeHash": "daad219dbaeb1c0dd507320d73d2d63218b223b034d83f34804aea5c12ad6457",
+      "previousTreeHashes": [
+        "113e14fa8c15cde0254554c4cda247894f6438e3332d1164060d1857114a2833",
+        "f5c3739a5bb2fa1b0e4ec5ced3157e7b6ed7d52a2630021aea400a2dbcd08ba7",
+        "e335c32b881414b3eaccf8ce9fc925685eb643f1893cbaff0b4a652e09f7c993",
+        "96f5cb59cfe3fb819ae225ecdc83cda5b9ae9f75aecf16d456fcf5d23cf00d5e",
+        "daad219dbaeb1c0dd507320d73d2d63218b223b034d83f34804aea5c12ad6457"
+      ]
+    },
+    {
+      "name": "dev-ui",
+      "treeHash": "2ba8e241d5ffb092b0be93537fd9c87b852cca817b29eb6603ff449ee86e1a34",
+      "previousTreeHashes": [
+        "21b1b533ab61e91bec587bfc8a71639c05dea50f9d8e3120248b23327afde38f",
+        "e0923543452d3ed5bbf3b10e0814ae29e55a3459639249a9d965ef675338b010",
+        "25f736e7df34155f20f34e2fc921169e672f4fbf1f5dc84473444efec5f672da",
+        "7a42fbae392ea0062098ddeaf46989b2562801ef7421f6e5bb805241bf300082",
+        "2ba8e241d5ffb092b0be93537fd9c87b852cca817b29eb6603ff449ee86e1a34"
+      ]
+    },
+    {
+      "name": "dev-unity",
+      "treeHash": "f9e35c7602c1c6ec3c316b25da4b2a1d4fe110945f071f14807f870688585737",
+      "previousTreeHashes": [
+        "6dd4bceaf817f64b66a1aae2d15ce99c81e1fb5f3ec874c241d2d471f223b9cd",
+        "9f73374c03a6e44af37e0561004ef3e6ad01218ea297189dd1397905cb24d4bf",
+        "4ba1db34ea31951c9505603228db3f8ec6833f67224ebb8edabe1a190f6872cc",
+        "e23208ccafb1eab07f2d550274034da473a18c608ae596ee1770d135a0c8b99e",
+        "f102c8380a28ec7aa242821271d79b74a8dc97035f83e2da6356f2caa0b4f0d6",
+        "84f72bd6d000669321fee9a8eb023d76ee90a8066b35d52f71f85bf83e6ef708",
+        "031c209b3c4515ead1f0b4b797c317d32a6bae5c656124842ffa4a73d3049525"
+      ]
+    },
+    {
+      "name": "dev-vrchat-avatar",
+      "treeHash": "cdb8f45c54b12c1b093687929d067c7fa15cac127ae7c42114c5a1811fae3e0d",
+      "previousTreeHashes": [
+        "c1218a86abc3719ad4a578e2c80d9f5c6ff4d43d99dc7dfb977e808f688054bb",
+        "7822ce4e5d688e7b7b850e32081ca8f5836b55152aacfcb8b27c807bcf320d8a",
+        "5384928539f3ff66b011a5ef8e179136afeac48a73086f07bda64721db2c97af",
+        "af12e4f364ffc340bb7e42c63d1346d10d307cae7cc01d530bb5fa5a57a7b0ea",
+        "71021ef781de3004a8abdb822a832cb7102f9549ba69c46b279d4cf06296983b",
+        "c821183e97aee7c3de6346520cfc7c8ae6e92cec889956765f975064d9b34ac9",
+        "74b564efff0e0bd3ddc8cb11d4c9b4751635c74d285df6a181ae31ec44302dfa",
+        "8d7f09e96f43da4a7d12492beb49c53e26ff2c7b680661a6680fa2f1188aca5b",
+        "f63879e7fa2bf454d260a5c2f4657e4893749d55c8a3cd37fbbc480a70cded4e",
+        "cdb8f45c54b12c1b093687929d067c7fa15cac127ae7c42114c5a1811fae3e0d"
+      ]
+    },
+    {
+      "name": "dev-vrchat-world",
+      "treeHash": "39851291b426cb944b5b854f67181ab2a35ac51961af1cd771878c4845cd272f",
+      "previousTreeHashes": [
+        "5908becfbb54d9aa17372acb03b9f5c8abcdb77ce2ea9ef87ebda7dae70e1ae3",
+        "bf2626a0e71cdfab114367bfeb5c17bbae3576ff246ceb3a2033ec489d25831a",
+        "2c19f9b665aae6dcf8daa286963ee006354548f54e9c51ecb07bb29a3a4485ef",
+        "11401e237135c3894c9029b4eb355e785b0ce3e8e349596539eb60851f43af68",
+        "8659b1e2fd4dd617e92461828f5c7f18bba0a8c17d18c7d0aea852816c0627d3",
+        "1eda8537c9a55e51ea1ae196f972ec20b6fd6fb9c3e68203ca4d786bcaf710ae",
+        "7ee5e79f2f774e11400fce9ef738d511f8b5d489c10df7562712260fed566c99"
+      ]
+    },
+    {
+      "name": "dev-web",
+      "treeHash": "35901cc5752b74a5b837705f157c5c03411cc614fe4b816ebc16634ca0443613",
+      "previousTreeHashes": [
+        "542b1e8b09237653e79e29541269fa06fb730cc8fd46f5bf1dcf26ba9626639d",
+        "393c9a1abc877fd488eb0e8531947929699c03ff130c48b17024d45faa7e5a04",
+        "4b6dbe5fd024bf8a61eeed721417829cdbc9f0a8df6a36014a9561b4d7cc7d4e",
+        "357c7a1425e504aaec9fd77d9b5374a03638865fa673a96a1deb05ec1994d95d",
+        "a5ec5b6b5200421dc8ca5ecd7b5b1d3f5e99ae07ef873dea2ede1e5e83f4d19a",
+        "772bf5b0c04589c4bf27103a3c3b6fa58cd6fc9f091e35a3968b6eda70ad0fb0",
+        "5a046e5e27add658a1b9b973e929da587cc04e8310de0dd3b11e4b646420f939"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "7bedee3735233821de6ea2a308ac79b2369fb6f224a85ba41051683492dccd73"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "cc9abab41b76a31fb0568044011445a452b2c49919e1697f8e6eb080653a4b50"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "75430e086f1843cab4d0ebf43addcf64d524b948ea94fb965451cf1be973f902"
+    },
+    {
+      "path": "CATALOGO-SKILLS.html",
+      "sha256": "69555e86e181bba576361cce11c4071af8c4912619dc2275b38a1dd6de4fc103"
+    },
+    {
+      "path": "COMO-COMBINAR.md",
+      "sha256": "e2f21a8d1ba71f5a78561fbefba22e1810e360eed3d9084a953d862c02685806"
+    },
+    {
+      "path": "COMO-USAR-AVATAR.html",
+      "sha256": "dd61fa8b1ac87bfed63a14ba362a20e0a524ee715532405a16924aa6abcaa1fd"
+    },
+    {
+      "path": "COMO-USAR.md",
+      "sha256": "10cc10121c30b4449585901cfc75b6182fc5120cd64756083b80d1b13db79698"
+    },
+    {
+      "path": "compatibility/blender-image-to-3d-runtime.patch",
+      "sha256": "15bb03bca09aa6534e9ff10be0732cf307d37f7bccd0e7233289cd26c496a982"
+    },
+    {
+      "path": "compatibility/LEIA-ME.md",
+      "sha256": "0782bd02c1bb9ad8ce0449a289cf92930a63247eced4d5009a1d3e6476fb0142"
+    },
+    {
+      "path": "FONTES.md",
+      "sha256": "798a6d833df276c0cf8a6b08bdd66d0bc1f45ef18c227efa98bc2b30542f8f66"
+    },
+    {
+      "path": "GUIA-OUTRA-CONTA.html",
+      "sha256": "0719c61ddd6f50494a2544b603bf2f17143a9f63f44a2e4bac73b4dede7d2c20"
+    },
+    {
+      "path": "GUIA-OUTRA-CONTA.md",
+      "sha256": "c97f5194396b4d69f2b14d42aa864fe63ae3c150bdef8da3eac4f9510527021b"
+    },
+    {
+      "path": "INSTALAR.cmd",
+      "sha256": "c05e750129acb4905d3e4fee1191b1f5b5c430f343fe88a821c4b37812a6ff8e"
+    },
+    {
+      "path": "INSTALAR.ps1",
+      "sha256": "aa3a3c83a9387007009e13c68e8650daeb995440811fab699a99ae74c4b984b7"
+    },
+    {
+      "path": "LEIA-ME.md",
+      "sha256": "10cc10121c30b4449585901cfc75b6182fc5120cd64756083b80d1b13db79698"
+    },
+    {
+      "path": "plugins/dev-profiles/.claude-plugin/plugin.json",
+      "sha256": "bcf25b1c2c39475266128affac0af146f0f6b2479d603368ad9d9c685e29cd1b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-animation/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-animation/SKILL.md",
+      "sha256": "425830f4814a8245e9c5f9c0feb43199c00dc810c01b028c31f0ae6c702417bf"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-assets/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-assets/SKILL.md",
+      "sha256": "c7e35c61c003804c6fe2052aee2ed4452eb37056ecd993a7d2176053fb7ca8d8"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-audit/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-audit/SKILL.md",
+      "sha256": "186ad171d4aad60bba87dc087547dbabb331303925dcded832d08766c5d789f1"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-backend/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-backend/SKILL.md",
+      "sha256": "2019bd9a2a6d6ce2430a17fc4d4f064b6b7bce621a52d069e91aa43d0716c30a"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-blender/references/catalogo-3d.md",
+      "sha256": "bc3549f422bf1b6fcbe7b8ca5244d82435bb84a69f7991466c8fc6d50eb393c1"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-blender/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-blender/references/modelagem-local.md",
+      "sha256": "aa36d6186e630672dc527d46caf5740ea1b8ace9d7b54b7afe41e6cd1d2fd16a"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-blender/references/runtime-local.md",
+      "sha256": "2c794db21384f6d98442a2247cd88b319434649ac06dc50d9361f5d03b0e0adf"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-blender/SKILL.md",
+      "sha256": "e88cb4c9465e3cc1dc420746e83bba2ac9e7743fb4cc8156b0bd1e784e79ad5d"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-core/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-core/references/plugins.md",
+      "sha256": "5ad0022d86ea0605f48b9cde064a7d040ca54cba856b275840a2aa26d28e83a6"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-core/SKILL.md",
+      "sha256": "5d23725a8bb1b154f9cf0d95573dcce1a23a038bdb0091dc77db77373f7c4de0"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-debug/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-debug/SKILL.md",
+      "sha256": "3ca80bc36adff6edf31b62d1d8ed3e38c791256809bd59129ea063d7114f1ff3"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-desktop/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-desktop/SKILL.md",
+      "sha256": "c1a555792a3fd3cfa8cfcf376568f4cd5c86eacc974e0c014401b6f05b05ec5d"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-docs/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-docs/SKILL.md",
+      "sha256": "63c3cde7c87dfc7ba9e4caa2800d01dd9ac26266c419622137e4a33083db6868"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-extract/references/formatos-e-ferramentas.md",
+      "sha256": "b10d01a576d907d0ea6a7d975bb2cc6481dc1c62685e70b0aa435293b958d957"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-extract/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-extract/SKILL.md",
+      "sha256": "74a00d1145dd4b7bfaa22830892f0dcf4f2136771176174baa45927837c39280"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-mcp/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-mcp/SKILL.md",
+      "sha256": "93eb90a2e91e64ccda90018526c6cbbec28217906b619b2fbb186723d032b210"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-modeling/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-modeling/SKILL.md",
+      "sha256": "5640e1f5c578d5fe810f6d5deb7411e45601e7e503be6d792956f2ecd8d2caee"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-performance/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-performance/SKILL.md",
+      "sha256": "dbea738c63d9fb2e63331b717b815564b1ad1931f186a1ca51a9de05e9580b7d"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-procedural/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-procedural/SKILL.md",
+      "sha256": "94a9d6a8c1f4105efcae585ab3f5c56ebc5c8bf0edbb32358c5d83f446530080"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-python/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-python/SKILL.md",
+      "sha256": "bf74fab8a152d3060548eacbabc73290e2699fec4fcb7cbf87e948332e753423"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-research/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-research/SKILL.md",
+      "sha256": "476eab563df407f1d3659ec88ed7de5cec48bb87260fcec26193dada67ef255b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-rigging/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-rigging/SKILL.md",
+      "sha256": "d792e425400d646fe002ff00854f2a663d553313ca77622663f7f80752c7e8a2"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-roblox/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-roblox/SKILL.md",
+      "sha256": "9210787311da095598c977974b8167e6d9ff30b733599dfdd718f241be91a55b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-security/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-security/SKILL.md",
+      "sha256": "efdac58c4296c87b117436117c88e6e3fa0800df37b7873e090dbc72f1fefa39"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-setup/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-setup/SKILL.md",
+      "sha256": "f570d05496fb316c1a8aca65bb65bd6e7c0f6be7cf3b7dd6ba7a652a4e621c90"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-shaders/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-shaders/SKILL.md",
+      "sha256": "8aa8be52afacf190bfb66910a297724e7d859468b5c12f2e7a80881c22796959"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-texturing/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-texturing/SKILL.md",
+      "sha256": "d87cfcca24fef77d184f4cf8ebe6d0a1180f3ff76caf0462cdc79a31de901aa5"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-ui/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-ui/SKILL.md",
+      "sha256": "ed1ec0689b7ddfdf96b7247a3346450a2074fcbbb7e5b6bf6a5068d352648f85"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-unity/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-unity/SKILL.md",
+      "sha256": "8b7b5d7d3817ffb33cb270eb99cd7480864d26fd9d987acfaae6b3f04f344048"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/atelier-avatar.md",
+      "sha256": "0514b27b1eb81f3d4ca1fb7fd214807b1ee51eff25ccd6fe7210955eb1b467ba"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/atelier-fontes.json",
+      "sha256": "e7191b698e05b34bb0503f44f7fc0d121d9148a54364b9a0d36b210cedff2c71"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/atelier-LICENSE.txt",
+      "sha256": "9b361938e961164cba68fcc13ecaa62e065344622bd431ddb8a57fd211762adb"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/blender-avatar.md",
+      "sha256": "e36c83be68a85ed978ab7c060301021f25d670eb7ab840b0f96f7023e4e5a37a"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/references/unity-avatar.md",
+      "sha256": "8700535b0f9873c64bd1a1cd9a5c681ed55bed32cd15ee7fbf6700ba39e85d15"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-avatar/SKILL.md",
+      "sha256": "f69f249f425f3e2441089b665e135f301e3e64f72b041ea5545d16eb84c32a71"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-world/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-vrchat-world/SKILL.md",
+      "sha256": "6621fb5e3c8f72d7e1caa765429321275414defdd9de25eba87949ba0d7e44c6"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-web/references/integracoes.md",
+      "sha256": "cd4543c22baf6d82092af18d0c12376eeefe4c7651267ca0a34ff66c42cc2e0b"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-web/references/unslop-web.md",
+      "sha256": "1d187d31b5f280ae312b6ad39e6e3f43a098b2f570bb43210da843e2850dcb0c"
+    },
+    {
+      "path": "plugins/dev-profiles/skills/dev-web/SKILL.md",
+      "sha256": "e87f8f6be2ffff861d688208f47e45490c738f4be20ab48057f5b5680d7538de"
+    },
+    {
+      "path": "plugins-externos.json",
+      "sha256": "cf274072469c30a9c5b3dba30689c4338a89e4ccdf6f4435fdbf4435008d05de"
+    },
+    {
+      "path": "README.md",
+      "sha256": "10cc10121c30b4449585901cfc75b6182fc5120cd64756083b80d1b13db79698"
+    },
+    {
+      "path": "RESULTADOS-MARKETPLACE.json",
+      "sha256": "15bb24592cf934ce479b6470fc72d8df76f9c43c7a7fa253196401f5e53523f6"
+    },
+    {
+      "path": "SIMULAR.cmd",
+      "sha256": "58e8b9d766ad60bb947e37bcb466c520d0c37433888308899c36a57c9664595f"
+    },
+    {
+      "path": "VERIFICACAO.md",
+      "sha256": "336e7c7508e910237b721d24cd90fc746c44df9cbb4c20fe95361a0f3d9dc70e"
+    }
+  ],
+  "release": "3.6.0"
+}

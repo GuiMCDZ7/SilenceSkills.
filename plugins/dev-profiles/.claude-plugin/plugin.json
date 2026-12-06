@@ -1,0 +1,20 @@
+{
+  "name": "dev-profiles",
+  "displayName": "Dev Profiles",
+  "version": "3.6.0",
+  "description": "27 perfis manuais para programação, Unity, VRChat e Blender. Core com Caveman padrão e opt-out; complementos externos instalados separadamente.",
+  "author": {
+    "name": "GuiMCDZ7",
+    "url": "https://github.com/GuiMCDZ7"
+  },
+  "homepage": "https://github.com/GuiMCDZ7/SilenceSkills.#readme",
+  "repository": "https://github.com/GuiMCDZ7/SilenceSkills.",
+  "keywords": [
+    "development",
+    "unity",
+    "vrchat",
+    "blender",
+    "skills",
+    "portuguese"
+  ]
+}

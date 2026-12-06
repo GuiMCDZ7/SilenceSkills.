@@ -1,0 +1,20 @@
+{
+  "name": "dev-profiles-marketplace",
+  "owner": {
+    "name": "GuiMCDZ7",
+    "url": "https://github.com/GuiMCDZ7"
+  },
+  "description": "Marketplace do pacote Dev Profiles para Claude, com 27 perfis de desenvolvimento em português.",
+  "plugins": [
+    {
+      "name": "dev-profiles",
+      "source": "./plugins/dev-profiles",
+      "version": "3.6.0",
+      "description": "27 perfis manuais para programação, Unity, VRChat e Blender. Core com Caveman padrão e opt-out; complementos externos instalados separadamente.",
+      "author": {
+        "name": "GuiMCDZ7",
+        "url": "https://github.com/GuiMCDZ7"
+      }
+    }
+  ]
+}

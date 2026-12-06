@@ -1,0 +1,30 @@
+{
+  "version": "3.6.0",
+  "plugin": "dev-profiles",
+  "marketplace": "dev-profiles-marketplace",
+  "skills": 27,
+  "agents": 0,
+  "hooks": 0,
+  "mcpServers": 0,
+  "tests": [
+    {
+      "check": "Manifests de plugin e marketplace aceitos pelo validador oficial",
+      "result": "PASS"
+    },
+    {
+      "check": "Instalação isolada reconhece um plugin com 27 skills, sem agentes, hooks ou MCPs",
+      "result": "PASS"
+    },
+    {
+      "check": "Política manual dos 27 perfis preservada",
+      "result": "PASS"
+    },
+    {
+      "check": "Fontes públicas e referências locais revisadas sem dados pessoais ou credenciais",
+      "result": "PASS"
+    }
+  ],
+  "modelBehaviorTested": false,
+  "accountInstallationTested": false,
+  "note": "Publicação em marketplace próprio. Não houve submissão ao diretório oficial da Anthropic."
+}
